@@ -13,6 +13,6 @@ Een SVG kun je dan ook snel en makkelijk veranderen (als je deze bijvoorbeeld op
 * `line` &rarr; lijn
 * `path` &rarr; tekeninstructies 
 * `polygon` &rarr; veel hoek
-* `text` &rarr; karakters en emoji’s
+* `text` &rarr; karakters en emoji’s 😎
 
 * `<g>` &rarr; meerdere elementen dezelfde stijl geven
