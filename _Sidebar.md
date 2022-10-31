@@ -9,7 +9,7 @@
 * [Week 5](https://github.com/ArisRosbach/tech-track-22-23/wiki/Week-5)
 
 ## Colleges 👩‍🏫 
-* [College 1](https://github.com/ArisRosbach/tech-track-22-23/wiki/College-1)
+* [SVG](https://github.com/ArisRosbach/tech-track-22-23/wiki/SVG)
 
 ## Research 💡 
 * [Inspiratie](https://github.com/ArisRosbach/tech-track-22-23/wiki/Inspiratie)
