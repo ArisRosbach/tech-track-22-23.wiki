@@ -1,4 +1,3 @@
-# SVG
 Tech Track | 26-10-22 | Vincent Vijn
 
 ## Scalable Vector Graphics
