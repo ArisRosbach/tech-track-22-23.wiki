@@ -1,4 +1,3 @@
-# Week 1
 Week 1 is vooral een introductie week geweest voor de Tech Tack binnen de Minor Information Design van CMD. Er is uitgelegd wat er van ons wordt verwacht en ondertussen zijn er opdrachten die ervoor zorgen dat je wat bekender wordt met code. <br>
 De Tech Track bestaat uit 3 dagen fysiek les op de HvA, en 2 lesvrije dagen waarbij je zelf aan de slag hoort te gaan.
 
