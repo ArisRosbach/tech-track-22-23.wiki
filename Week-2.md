@@ -12,7 +12,7 @@ Na wat feedback van de leraren ben ik wel van plan een API te gebruiken, dit omd
 Meer over mijn onderzoek vind je op de [...]() pagina. Hier heb ik mijn gehele proces in vast gelegd.
 
 ## College
-Deze week hadden we een gast college van Cas Obdamn, meer hierover vind je op de [...]() pagina. Cas is een Data Engineer voor DEPT Agency. Hij kwam vertellen over hoe ze bij DEPT omgaan met data van een klant. 
+Deze week hadden we een gast college van Cas Obdamn, een samenvatting vind je op de [Data in Practice](https://github.com/ArisRosbach/tech-track-22-23/wiki/Data-in-Practice) pagina. Cas is een Data Engineer voor DEPT Agency. Hij kwam vertellen over hoe ze bij DEPT omgaan met data van een klant. 
 
 Een interessant maar ingewikkelde college, die ons eigenlijk verteld dat data nooit echt schoon en overzichtelijk is. Bij DEPT zorgen ze ervoor dat ze de data van een klant wel overzichtelijk wordt zodat die kan worden gebruikt voor allerlei doeleinden.
 
