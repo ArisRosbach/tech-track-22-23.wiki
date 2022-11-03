@@ -10,6 +10,7 @@
 
 ## Colleges 👩‍🏫 
 * [SVG](https://github.com/ArisRosbach/tech-track-22-23/wiki/SVG)
+* [Data in Practice](https://github.com/ArisRosbach/tech-track-22-23/wiki/Data-in-Practice)
 
 ## Research 💡 
 * [Inspiratie](https://github.com/ArisRosbach/tech-track-22-23/wiki/Inspiratie)
