@@ -1,7 +1,9 @@
-Week 1 is vooral een introductie week geweest voor de Tech Tack binnen de Minor Information Design van CMD. Er is uitgelegd wat er van ons wordt verwacht en ondertussen zijn er opdrachten die ervoor zorgen dat je wat bekender wordt met code. <br>
-De Tech Track bestaat uit 3 dagen fysiek les op de HvA, en 2 lesvrije dagen waarbij je zelf aan de slag hoort te gaan.
+Week 1 is vooral een introductie week geweest voor de Tech Tack binnen de Minor Information Design van CMD. Er is uitgelegd wat er van ons wordt verwacht en ondertussen zijn er opdrachten die ervoor zorgen dat je wat bekender wordt met code.
+
+Tijdens de eerste les hebben we een korte survey ingevuld met als doel om te laten zien hoe rommelig datasets kunnen zijn. Iedereen kan een vraag anders interpreteren of gewoonweg anders invullen. Hoofdletters ontbreken, cijfers worden uitgeschreven of antwoorden worden niet ingevuld.
 
 ## Oefeningen
+Om weer een beetje in te komen in het schrijven van code hebben we deze week in totaal 5 opdrachten gekregen. <br>
 De eerste 3 opdrachten bestond uit het opschonen/normaliseren van data. Iets wat later van pas kan komen wanneer je een dataset wilt opschonen. <br>
 Denk aan strings omzetten naar nummers en namen laten beginnen met een hoofdletter.
 
@@ -22,9 +24,13 @@ https://codepen.io/Arisr/pen/YzvPqvQ
 **Opdracht 5:** <br>
 https://codepen.io/Arisr/pen/YzvPWmg 
 
+Aan het eind van de week zijn we dieper ingegaan op de opdrachten. Hoe gebruik je `.map()`, `.filter()` en `.reduce()` om je data te kunnen opschonen. Wat doen deze functies?
+
 ## College
 Door Vincent Vijn zijn we deze week geïntroduceerd in SVG’s, Scalable Vector Graphics. Meer daarover op de [SVG](https://github.com/ArisRosbach/tech-track-22-23/wiki/SVG) pagina.
 
 ## Bereikt
 Deze week ben ik weer wat bekender met Javascript dankzij de oefeningen. <br>
-Daarnaast heb ik deze GitHub repository opgezet en gedeeld zodat iedereen deze kan inzien. 
+Daarnaast heb ik een GitHub repository opgezet en gedeeld zodat iedereen deze kan inzien. Daarin zal mijn uiteindelijke werk op te vinden zijn. <br>
+In de Github repository heb ik ook al een Wiki opgezet, hier zal ik mijn documentatie in bijhouden.
+
