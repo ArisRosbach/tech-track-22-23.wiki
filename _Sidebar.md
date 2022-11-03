@@ -14,5 +14,5 @@
 
 ## Research 💡 
 * [Brainstorm & Research](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-&-Research)
-* [Datasets](https://github.com/ArisRosbach/tech-track-22-23/wiki/Datasets)
+* [Mijn API](https://github.com/ArisRosbach/tech-track-22-23/wiki/Mijn-API)
 
