@@ -1,1 +1,0 @@
-Hier komt alles info over mijn gevonden inspiratie.
