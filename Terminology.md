@@ -1,30 +1,30 @@
 Tech Track | 04-11-22 | Robert Spier
 
-**Modules:**
-Modules is een simpele manier om onze code op te delen in verschillende bestanden. 
+**Modules:** <br>
+Modules is een simpele manier om onze code op te delen in verschillende bestanden. <br>
 Ze zijn een build-in functionality van JavaScript. 
 
-**Functions:**
-Modules bestaan meestal uit verschillende functions.
-Ze zijn er om individuele taken in een module op te kunnen vangen.
-Ze kunnen veel dingen tegelijk doen, maar wij gebruiken ze om 1 specifieke taak uit te voeren.
+**Functions:** <br>
+Modules bestaan meestal uit verschillende functions. <br>
+Ze zijn er om individuele taken in een module op te kunnen vangen. <br>
+Ze kunnen veel dingen tegelijk doen, maar wij gebruiken ze om 1 specifieke taak uit te voeren. <br>
 Functions kun je dan ook hergebruiken.
 
-**Frameworks:**
-Frameworks hebben een bepaalde structuur. Wij vragen vervolgens of deze  specifieke opdrachten wil doen zodat we krijgen wat we willen.
-Voorbeelden van Frameworks zijn: React, Angular & Vue.js
-Wij leren Vanilla code zodat we makkelijk kunnen switchen tussen verschillende frameworks.
+**Frameworks:**<br>
+Frameworks hebben een bepaalde structuur. Wij vragen vervolgens of deze  specifieke opdrachten wil doen zodat we krijgen wat we willen. <br>
+Voorbeelden van Frameworks zijn: React, Angular & Vue.js <br>
+Wij leren Vanilla code zodat we makkelijk kunnen switchen tussen verschillende frameworks. <br>
 
-**Libraries:**
-Libraries zijn verzamelingen van gerelateerde functionaliteiten.
-D3 is eigenlijk een library, echter kunnen we d3 importeren als module.
-Met d3 houden wij de controle over JavaScript, bij een library zit je gebonden aan een bepaalde manier.
+**Libraries:** <br>
+Libraries zijn verzamelingen van gerelateerde functionaliteiten. <br>
+D3 is eigenlijk een library, echter kunnen we d3 importeren als module. <br>
+Met d3 houden wij de controle over JavaScript, bij een library zit je gebonden aan een bepaalde manier. <br>
 
-**Classes:**
-Classes zijn een speciale vorm van objecten. 
-D3 bevat eigenlijk allerlei classes. Die importeren we zodat we vervolgens individuele classes kunnen aanroepen.
+**Classes:** <br>
+Classes zijn een speciale vorm van objecten.  <br>
+D3 bevat eigenlijk allerlei classes. Die importeren we zodat we vervolgens individuele classes kunnen aanroepen. <br>
 
-**Tools:**
-Tools hebben geen directe visuele resultaten.
-Het is een manier om onze code en workflow te optimaliseren.
-Voorbeelden van tools zijn: ESLint, Vite en SASS.
+**Tools:** <br>
+Tools hebben geen directe visuele resultaten. <br>
+Het is een manier om onze code en workflow te optimaliseren. <br>
+Voorbeelden van tools zijn: ESLint, Vite en SASS. <br>
