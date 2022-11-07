@@ -1,7 +1,7 @@
 D3 staat voor: **Data Driven Documents** <br>
 D3.js is een JavaScript library voor manipulating documents gebaseerd op data.
 
-## Waarom gebruiken ik D3?
+## Waarom gebruiken ik D3.js?
 Waarom ik het gebruik is het best duidelijk te maken door D3 te vergelijken met andere programma’s.
 
 ### Zonder code visualiseren
