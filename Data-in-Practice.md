@@ -1,4 +1,4 @@
-Tech Track | 02-11-22 | Cas Obdamn
+Tech Track | 02-11-22 | Cas Obdam
 
 ## DEPT Agency
 Cas is een Data Engineer die werkt voor DEPT Agency. <br>
