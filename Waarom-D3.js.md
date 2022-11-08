@@ -26,3 +26,5 @@ Je kunt je gebruikers laten filteren, animaties tonen. Daarbij kun je patronen t
 D3 maakt gebruik van SVG’s die dus naar wens zijn aan te passen. <br>
 Daarbij kun je met D3 de data makkelijk updaten, met andere woorden, je charts zullen altijd blijven werken. <br>
 Als laatst is D3 erg snel, dus je kunt grote datasets omzetten naar visualisaties.
+
+Daarom zal ik dus gebruik gaan maken van de D3.js library.
