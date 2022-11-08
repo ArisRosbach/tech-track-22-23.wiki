@@ -8,6 +8,10 @@ Zo heb ik een barchart gemaakt van de duur van alle attracties in Disneyland Par
 
 Uiteindelijk ben ik gaan kijken of het me lukt om een Treemap te maken. <br>
 Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken hoe ik dit zou kunnen doen: <br>
+* https://observablehq.com/@d3/zoomable-treemap
+* https://observablehq.com/@d3/treemap
+* https://bl.ocks.org/mbostock/4063582
+* https://www.d3indepth.com/hierarchies/
 
 ## College
 Deze week hadden we een gast college van Wimer Hazenberg van Clarify, meer hierover vind je op de … pagina. 
