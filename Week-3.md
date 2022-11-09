@@ -6,7 +6,7 @@ Deze week zijn we bezig geweest met het uitproberen en maken van data visualisat
 Zo heb ik een barchart gemaakt van de duur van alle attracties in Disneyland Paris: 
 * https://codepen.io/Arisr/pen/MWXbXeN?editors=1010 
 
-Ook ben ik bezig geweest met oefeningen op freeCodeCamp: https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3
+Ook ben ik bezig geweest met oefeningen op freeCodeCamp: https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3 <br>
 Door dit te doen heb ik een beter beeld van wat ik allemaal kan met D3
 
 Uiteindelijk ben ik gaan kijken of het me lukt om een Treemap te maken. <br>
