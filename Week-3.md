@@ -2,9 +2,12 @@ Week 3 is de start van het daadwerkelijk maken van mijn interactieve visualisati
 Dankzij mijn [brainstorm en research](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-&-Research) van vorige week heb ik een idee van wat ik wil gaan visualiseren. Dus nu is het tijd om dat te gaan proberen maken met behulp van de D3.js library.
 
 ## Oefeningen
-Deze week zijn we bezig geweest met het uitproberen en maken van data visualisaties met D3.js. Daarom ben ik bezig geweest met maken van visualisaties. Dit mocht met random data maar mij leek het leuk om al meteen te beginnen met mijn eigen API zodat ik een beetje kon zien wat ik er allemaal wel en niet mee kan. <br>
+Deze week zijn we bezig geweest met het uitproberen en maken van data visualisaties met D3.js. Dit mocht met random data maar mij leek het leuk om al meteen te beginnen met mijn eigen API zodat ik een beetje kon zien of me dat al een beetje wil lukken. <br>
 Zo heb ik een barchart gemaakt van de duur van alle attracties in Disneyland Paris: 
 * https://codepen.io/Arisr/pen/MWXbXeN?editors=1010 
+
+Ook ben ik bezig geweest met oefeningen op freeCodeCamp: https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3
+Door dit te doen heb ik een beter beeld van wat ik allemaal kan met D3
 
 Uiteindelijk ben ik gaan kijken of het me lukt om een Treemap te maken. <br>
 Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken hoe ik dit zou kunnen doen: <br>
