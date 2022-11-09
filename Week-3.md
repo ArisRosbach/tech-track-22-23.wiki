@@ -18,11 +18,14 @@ Zo heb ik een barchart gemaakt van de duur van alle attracties in Disneyland Par
 
 <br>
 Uiteindelijk ben ik gaan kijken of het me lukt om een Treemap te maken. <br>
-Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken hoe ik dit zou kunnen doen: <br>
+Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken hoe ik dit zou kunnen doen: 
+
 * https://observablehq.com/@d3/zoomable-treemap
-* https://observablehq.com/@d3/treemap
-* https://bl.ocks.org/mbostock/4063582
-* https://www.d3indepth.com/hierarchies/
+* https://observablehq.com/@d3/treemap 
+* https://bl.ocks.org/mbostock/4063582 
+* https://www.d3indepth.com/hierarchies/ 
+* https://codepen.io/moktc/pen/XMGgwP
+* https://stackoverflow.com/questions/67155151/using-d3-js-to-create-a-simple-treemap
 
 ## College
 Deze week hadden we een gast college van Wimer Hazenberg van Clarify, meer hierover vind je op de [Nature Based Solutions](https://github.com/ArisRosbach/tech-track-22-23/wiki/Nature-Based-Solutions) pagina. Wimer is Director Interactive bij het bedrijf Clarify. <br>
