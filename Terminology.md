@@ -17,8 +17,8 @@ Wij leren Vanilla code zodat we makkelijk kunnen switchen tussen verschillende f
 
 **Libraries:** <br>
 Libraries zijn verzamelingen van gerelateerde functionaliteiten. <br>
-D3 is eigenlijk een library, echter kunnen we d3 importeren als module. <br>
-Met d3 houden wij de controle over JavaScript, bij een library zit je gebonden aan een bepaalde manier. <br>
+D3.js is eigenlijk een library, echter kunnen we D3 importeren als module. <br>
+Met D3 houden wij de controle over JavaScript, bij een library zit je gebonden aan een bepaalde manier. <br>
 
 **Classes:** <br>
 Classes zijn een speciale vorm van objecten.  <br>
