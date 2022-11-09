@@ -25,7 +25,8 @@ Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken ho
 * https://www.d3indepth.com/hierarchies/
 
 ## College
-Deze week hadden we een gast college van Wimer Hazenberg van Clarify, meer hierover vind je op de … pagina. 
+Deze week hadden we een gast college van Wimer Hazenberg van Clarify, meer hierover vind je op de [Nature Based Solutions](https://github.com/ArisRosbach/tech-track-22-23/wiki/Nature-Based-Solutions) pagina. Wimer is Director Interactive bij het bedrijf Clarify. <br>
+Hij kwam vertellen over hoe ze bij Clarify omgaan met een project. In dit geval het Nature Based Solutions project in opdracht van PBL.
 
 ## Bereikt
 In deze week heb ik ….
