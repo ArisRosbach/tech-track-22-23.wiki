@@ -27,9 +27,14 @@ Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken ho
 * https://codepen.io/moktc/pen/XMGgwP
 * https://stackoverflow.com/questions/67155151/using-d3-js-to-create-a-simple-treemap
 
+Daarnaast heb ik hulp gehad van de leraren. Hierbij is het me nu gelukt om een code pen te maken die een treemap weergeeft van mijn Disneyland Paris API. Daarnaast is het ook gelukt, met hulp, om een functie te laten werken wanneer ik op een onderdeel uit de treemap klik.
+* https://codepen.io/Arisr/pen/oNyWgaR
+
 ## College
 Deze week hadden we een gast college van Wimer Hazenberg van Clarify, meer hierover vind je op de [Nature Based Solutions](https://github.com/ArisRosbach/tech-track-22-23/wiki/Nature-Based-Solutions) pagina. Wimer is Director Interactive bij het bedrijf Clarify. <br>
 Hij kwam vertellen over hoe ze bij Clarify omgaan met een project. In dit geval het Nature Based Solutions project in opdracht van PBL.
 
 ## Bereikt
-In deze week heb ik ….
+In deze week ben ik wat bekender geworden met D3.js. Dankzij de lessen en de opdrachten snap ik nu wat meer wat ik allemaal met D3 kan. Daarnaast ben ik gewoon een beetje aan de slag gegaan, want deer leer ik het meest van. Door dingen uit te proberen zie ik wat er gebeurt met mijn data en snap ik steeds beter hoe ik zelf een chart zou kunnen maken. <br>
+Daarna ben ik bezig geweest met het maken van een treemap. Ik heb uiteindelijk een simpele code gevonden en ben vanuit daar verder gegaan met het toevoegen van mijn eigendata. Ook ben ik een beetje bezig geweest met de stijling. <br>
+Deze week ben ik dan ook geëindigd met een treemap gebaseerd op mijn data. Iets waar ik voor deze week dan ook erg blij mee ben dat dat is gelukt.
