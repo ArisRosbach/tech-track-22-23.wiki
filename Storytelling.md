@@ -17,16 +17,26 @@ Met transities kun je vertellen dat iets van A naar B moet.
 Voordelen:
 * We gebruiken het om te switchen tussen states (hover, focus, etc)
 * Het is toe te passen op veel CSS properties
-* Het is de meest efficiënte manier om te animeren
+* Het is de meest memory efficiënte manier om te animeren
 
 Nadelen:
-* ..
+* Het heeft user input nodig
 
 ## CSS keyframes
 Met een keyframe kun je punten definiëren op een soort tijdlijn.
 
-In css: <br>
-`<Voorbeeld code neerzetten>`
+Voorbeeld in css: <br>
+```
+@keyframes turn {
+  0% {
+    transform: rotate(0deg);
+  },
+  100% {
+    transform: rotate(360deg);
+  }
+}
+```
+
 
 Als je geen volledige controle nodig hebt over je animatie is dit heel handig.<br>
 Want is de animatie eenmaal begonnen, dan heb je er verder geen controle meer over.
