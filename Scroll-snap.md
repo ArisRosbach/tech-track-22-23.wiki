@@ -23,7 +23,7 @@ scroll-snap-type: y mandatory;
 scroll-snap-align: start || center || end;
 ```
 
-### Varianten
+### Variants
 Maar naast de basics heb je ook andere varianten van de scroll snap. 
 Hier een paar uitgelegd:
 * Matrix &rarr; `scroll-snap-type: both madatory;` <br>
