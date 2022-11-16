@@ -18,5 +18,5 @@
 ## Research 💡 
 * [Brainstorm & Research](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-&-Research)
 * [Mijn API](https://github.com/ArisRosbach/tech-track-22-23/wiki/Mijn-API)
-* [Waarom D3.js](https://github.com/ArisRosbach/tech-track-22-23/wiki/Waarom-D3.js)
+* [Waarom D3.js](https://github.com/ArisRosbach/tech-track-22-23/wiki/D3.js)
 * [Scroll snap](https://github.com/ArisRosbach/tech-track-22-23/wiki/Scroll-snap)
