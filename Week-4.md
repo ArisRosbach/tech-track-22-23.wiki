@@ -16,6 +16,9 @@ Zo heb ik rondgezocht hoe je patterns als achtergrond kunt gebruiken in een svg.
 * https://css-tricks.com/snippets/svg/svg-patterns/
 * https://stackoverflow.com/questions/3796025/fill-svg-path-element-with-a-background-image
 
+Nu het lukt om een afbeelding als pattern te gebruiken ben ik afbeeldingen van park gebieden gaan verzamelen om die te gebruiken als achtergrond. <br>
+De afbeeldingen komen van de site van Disneyland Paris zelf: https://www.disneylandparis.com/nl-nl/bestemmingen/
+
 ## College
 Deze week was Roos Verkade, Software Engineer bij NOSop3, te gast. Zij is degene die de Interactives van NOSop3 bouwt. Het proces die ze doorloopt voordat zo'n Interactive is opgeleverd kwam ze aan ons uitleggen. <br>
 Meer vind je op de [Interactives](https://github.com/ArisRosbach/tech-track-22-23/wiki/Interactives) pagina.
