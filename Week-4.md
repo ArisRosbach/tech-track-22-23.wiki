@@ -10,10 +10,20 @@ Bronnen die ik heb gebruikt hiervoor zijn:
 * https://www.d3indepth.com/enterexit/
 * https://codepen.io/robertspier/pen/XWYMdPb?editors=0010
 
+Ook ben ik een beetje bezig geweest met het uiterlijk van mijn project. <br>
+Zo heb ik rondgezocht hoe je patterns als achtergrond kunt gebruiken in een svg.
+* https://pattern.monster/flower-6/
+* https://css-tricks.com/snippets/svg/svg-patterns/
+* https://stackoverflow.com/questions/3796025/fill-svg-path-element-with-a-background-image
 
 ## College
-Deze week was Roos Verkade van NOSop3 te gast. Ze kwam vertellen over hun project "Flitser". Meer vind je op de [...](...) pagina.
-
+Deze week was Roos Verkade, Software Engineer bij NOSop3, te gast. Zij is degene die de Interactives van NOSop3 bouwt. Het proces die ze doorloopt voordat zo'n Interactive is opgeleverd kwam ze aan ons uitleggen. <br>
+Meer vind je op de [Interactives](https://github.com/ArisRosbach/tech-track-22-23/wiki/Interactives) pagina.
 
 ## Bereikt
-In deze week ....
+Na lang struggelen en heel wat hulp vragen, is het me uiteindelijk gelukt om te zorgen dat wanneer je op een gebied uit mijn treemap klikt je de attracties te zien krijgt in een nieuwe treemap. <br>
+In de onderstaande codepen vind je de minder uitgebreide versie van de code die dat mogelijk maakt:
+* https://codepen.io/Arisr/pen/qBKjPmG?editors=0011
+
+Daarnaast ben ik wat meer bezig geweest met de styling van mijn project. Ook ben ik bezig geweest met het bijhouden van comments in mijn code zodat deze leesbaar is. Maar ook zodat ik begrijp wat er allemaal gebeurd. <br>
+Mijn documentatie in mijn Wiki is verder helemaal bijgewerkt en up-to-date.
