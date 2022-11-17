@@ -27,7 +27,10 @@ Hierbij heb ik wat bronnen gevonden met data en uitleg die me duidelijk maken ho
 * https://codepen.io/moktc/pen/XMGgwP
 * https://stackoverflow.com/questions/67155151/using-d3-js-to-create-a-simple-treemap
 
-Daarnaast heb ik hulp gehad van de leraren. Hierbij is het me nu gelukt om een code pen te maken die een treemap weergeeft van mijn Disneyland Paris API. Daarnaast is het ook gelukt, met hulp, om een functie te laten werken wanneer ik op een onderdeel uit de treemap klik.
+Daarnaast heb ik hulp gehad van de leraren. Hierbij is het me nu gelukt om een code pen te maken die een treemap weergeeft van mijn Disneyland Paris API.
+* https://codepen.io/Arisr/pen/dyKOKwm
+
+Daarnaast is het me gelukt om in plaats van een hele loop te moeten schrijven, gebruik te maken van d3.rollups. En ook is het, met hulp, gelukt om een functie te laten werken wanneer ik op een onderdeel uit de treemap klik.
 * https://codepen.io/Arisr/pen/oNyWgaR
 
 ## College
