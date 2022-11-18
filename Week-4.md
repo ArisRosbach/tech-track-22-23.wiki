@@ -16,8 +16,11 @@ Zo heb ik rondgezocht hoe je patterns als achtergrond kunt gebruiken in een svg.
 * https://css-tricks.com/snippets/svg/svg-patterns/
 * https://stackoverflow.com/questions/3796025/fill-svg-path-element-with-a-background-image
 
-Nu het lukt om een afbeelding als pattern te gebruiken ben ik afbeeldingen van park gebieden gaan verzamelen om die te gebruiken als achtergrond. <br>
-De afbeeldingen komen van de site van Disneyland Paris zelf: https://www.disneylandparis.com/nl-nl/bestemmingen/
+Ook heb ik uitgevogeld hoe ik een tooltip kan toevoegen aan mijn treemap die info geeft over de blokken:
+* https://codepen.io/vijnv/pen/RwJKBeO
+* https://d3-graph-gallery.com/graph/interactivity_tooltip.html
+
+Voor de afbeeldingen die ik gebruik als achtergrond van mijn treemap komen allemaal van de site van Disneyland Paris zelf: https://www.disneylandparis.com/nl-nl/bestemmingen/
 
 ## College
 Deze week was Roos Verkade, Software Engineer bij NOSop3, te gast. Zij is degene die de Interactives van NOSop3 bouwt. Het proces die ze doorloopt voordat zo'n Interactive is opgeleverd kwam ze aan ons uitleggen. <br>
@@ -28,5 +31,5 @@ Na lang struggelen en heel wat hulp vragen, is het me uiteindelijk gelukt om te 
 In de onderstaande codepen vind je de minder uitgebreide versie van de code die dat mogelijk maakt:
 * https://codepen.io/Arisr/pen/qBKjPmG?editors=0011
 
-Daarnaast ben ik wat meer bezig geweest met de styling van mijn project. Ook ben ik bezig geweest met het bijhouden van comments in mijn code zodat deze leesbaar is. Maar ook zodat ik begrijp wat er allemaal gebeurd. <br>
+Daarnaast ben ik wat meer bezig geweest met de styling van mijn project. Ook ben ik bezig geweest met het bijhouden van comments in mijn code zodat deze leesbaar is. Maar ook zodat ik begrijp wat er allemaal gebeurt. <br>
 Mijn documentatie in mijn Wiki is verder helemaal bijgewerkt en up-to-date.
