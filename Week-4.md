@@ -16,11 +16,18 @@ Zo heb ik rondgezocht hoe je patterns als achtergrond kunt gebruiken in een svg.
 * https://css-tricks.com/snippets/svg/svg-patterns/
 * https://stackoverflow.com/questions/3796025/fill-svg-path-element-with-a-background-image
 
-Ook heb ik uitgevogeld hoe ik een tooltip kan toevoegen aan mijn treemap die info geeft over de blokken:
+Voor de afbeeldingen die ik gebruik als achtergrond van mijn treemap komen allemaal van de site van Disneyland Paris zelf: https://www.disneylandparis.com/nl-nl/bestemmingen/
+
+Verder heb ik uitgevogeld hoe ik een tooltip kan toevoegen aan mijn treemap die info geeft over de blokken:
 * https://codepen.io/vijnv/pen/RwJKBeO
 * https://d3-graph-gallery.com/graph/interactivity_tooltip.html
 
-Voor de afbeeldingen die ik gebruik als achtergrond van mijn treemap komen allemaal van de site van Disneyland Paris zelf: https://www.disneylandparis.com/nl-nl/bestemmingen/
+En ben ik bezig geweest met het aanpassen van mijn tekst in de Treemap. Met de text element kun je weinig styling toevoegen dus ben ik gaan kijken hoe ik dit kan oplossen:
+* https://stackoverflow.com/questions/4991171/auto-line-wrapping-in-svg-text
+* https://stackoverflow.com/questions/20867514/can-not-break-long-sentence-in-a-d3-generated-svg-text
+* https://stackoverflow.com/questions/13188125/d3-add-multiple-classes-with-function
+
+
 
 ## College
 Deze week was Roos Verkade, Software Engineer bij NOSop3, te gast. Zij is degene die de Interactives van NOSop3 bouwt. Het proces die ze doorloopt voordat zo'n Interactive is opgeleverd kwam ze aan ons uitleggen. <br>
