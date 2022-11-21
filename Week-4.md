@@ -1,7 +1,7 @@
 Deze week zitten we op de helft van de Tech Track. Het zal gaan over storytelling. Het is namelijk belangrijk om te begrijpen hoe technische oplossingen werken die ervoor zorgen dat mensen worden overgehaald om jouw gehele visualisatie door te lezen. <br>
 Het zal dus gaan over de principes van storytelling en animatie.
 
-## Oefeningen
+## Aan de slag
 Deze week is het de bedoeling om naar de presentatie te kijken van Adam Argyle over scroll snap. Hiervan heb ik een kleine samenvatting gemaakt met daarbij ideeën voor mijn eigen project. Dit kun je terug vinden op de [Scroll snap](https://github.com/ArisRosbach/tech-track-22-23/wiki/Scroll-snap) pagina.
 
 Daarnaast ben ik verder gegaan met mijn treemap. Mijn bedoeling is om met Enter-Exit-Update ervoor te zorgen dat wanneer je op een gebied uit het park klikt, je de attracties krijgt te zien in die treemap. <br>
