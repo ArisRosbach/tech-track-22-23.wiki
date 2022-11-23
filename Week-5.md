@@ -8,9 +8,11 @@ Deze week ben ik vooral bezig geweest met het uiterlijk en de gebruiksvriendelij
 Hier ben ik vorige week al goed mee begonnen maar deze week wil ik dat verder uitbreiden.<br>
 
 Zo ben ik bezig geweest met het weergeven van informatie van de attracties die in een gebied aanwezig zijn:
-**Hier komt foto**
+<p align="center">
+  <img width="60%" src="https://user-images.githubusercontent.com/94171125/203545308-d8d52bb1-1fd5-453d-99d0-a2852bd0106c.png" />
+</p>
 
-En verder ben ik veel bezig geweest met CSS. <br>
+En verder ben ik veel bezig geweest met de styling van mijn project. <br>
 Een aantal bronnen die ik hiervoor gebruikt heb zijn:
 * https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * https://codepen.io/vijnv/pen/RwJKBeO
@@ -18,15 +20,17 @@ Een aantal bronnen die ik hiervoor gebruikt heb zijn:
 * https://www.w3schools.com/css/css3_buttons.asp
 * https://fossheim.io/writing/posts/css-text-gradient/
 
-Ook ben ik bezig geweest met JavaScript. <br>
+Waar ik veel onderzoek naar heb gedaan is het werken met scroll-snap:
+* https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-snap-stop
+* https://css-tricks.com/practical-css-scroll-snapping/
+* https://alvarotrigo.com/blog/why-not-to-use-css-scroll-snap/
+* https://codepen.io/hrshishym/pen/wvXPpXQ
+
+Daarnaast ben ik verdergegaan met JavaScript. <br>
 Bronnen die ik daarvoor gebruik heb zijn als volgt:
 * https://www.w3schools.com/js/js_htmldom_html.asp
 * https://gramener.github.io/d3js-playbook/events.html
 * https://builtin.com/software-engineering-perspectives/innerhtml-vs-innertext
-
-## Feedback
-Geen gast deze week, wel een individueel feedback moment. <br>
-Ik ben ik gesprek geweest met ... Meer hierover vind je op de [...]() pagina.
 
 ## Bereikt
 Deze week ben ik voor mijn gevoel heel veel verder gekomen. Waar ik vorige week alleen nog een werkende treemap had is nu mijn project visueel ook een stuk meer gegroeid. <br>
