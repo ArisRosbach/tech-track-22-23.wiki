@@ -47,8 +47,7 @@ Er wordt gesnapt naar een item in een item, die komt dan in het midden te staan
 
 ## Ideas
 Scroll snap geeft dus heel veel mogelijkheden voor het vertellen voor het verhaal.<br>
-Een aantal ideeën die ik zou kunnen toepassen voor mijn project is een soort begin scherm waarop een grootte titel staat, en wanneer je scrolt kom je als gebruiker bij mijn treemap. Iets leuks wat daarbij zou kunnen passen is dat de tekst anders meebeweegt dan de pagina zelf. <br>
-Ook vind het Matrix idee erg leuk, maar aangezien ik een zoomable treemap maak zou ik nog niet zo goed weten hoe ik dat zou kunnen toepassen. Mischien mijn bronnen weergeven?
+Een leuk idee die ik zou kunnen toepassen voor mijn project is een soort begin scherm met daaronder mijn treemap. Dus eerst zie je een titel met eventueel wat uitleg, en zodra je scrolt kom je vervolgens bij mijn treemap uit.
 
 
 ## Bronnen
