@@ -37,7 +37,10 @@ Hieronder staat beschreven welke stappen je door moet wil je zelf een project li
 * Daarnaast worden bij de _Build and Output Settings_ automatisch de build en install command en output directory ingevuld
 * Klopt alles? Dan kun je klikken op _Deploy_
 
-Als het goed is, is nu je project te vinden in een live URL
+Als het goed is, is nu je project live gezet op Vercel. In mijn geval ziet dat er als volgt uit:
+<p align="center">
+  <img width="70%" src="https://user-images.githubusercontent.com/94171125/203956652-3c6fca45-2cd8-4ca3-8c2b-903a3a9a9dd9.png" />
+</p>
 
 ## Bronnen
 * https://pages.github.com/
