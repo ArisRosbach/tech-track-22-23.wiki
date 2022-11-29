@@ -19,6 +19,7 @@
 ## Research 💡 
 * [Research dataset](https://github.com/ArisRosbach/tech-track-22-23/wiki/Research-dataset)
 * [Mijn API](https://github.com/ArisRosbach/tech-track-22-23/wiki/Mijn-API)
+* [Brainstrom concept](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-concept)
 * [D3.js](https://github.com/ArisRosbach/tech-track-22-23/wiki/D3.js)
 * [Scroll snap](https://github.com/ArisRosbach/tech-track-22-23/wiki/Scroll-snap)
 * [Deployment](https://github.com/ArisRosbach/tech-track-22-23/wiki/Deployment)
