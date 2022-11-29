@@ -1,4 +1,4 @@
-Tijdens mijn [brainstorm sessie en online onderzoek](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-&-Research) ben ik tot de conclusie gekomen om mijn eigen API te maken. <br>
+Tijdens mijn [research sessie naar een dataset](https://github.com/ArisRosbach/tech-track-22-23/wiki/Research-dataset) ben ik tot de conclusie gekomen om mijn eigen API te maken. <br>
 Hiervoor heb ik gebruik gemaakt van https://github.com/benborgers/opensheet waarin stap voor stap staat beschreven wat de bedoeling is als je een Google Sheet wilt omzetten naar een API.
 
 ## Google Sheet
