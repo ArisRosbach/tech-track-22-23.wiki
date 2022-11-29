@@ -1,5 +1,3 @@
-Hier komt alles info over week 5
-
 Vanaf deze week hebben we alle stof gekregen die we nodig hebben voor het maken van een interactieve datavisualisatie.  <br>
 We gaan wat dieper in sommige onderwerpen in en verder is het vooral verder werken aan je project. Hierop zullen we ook feedback krijgen en zijn we dus bezig met het voorbereiden van de assesment.
 
