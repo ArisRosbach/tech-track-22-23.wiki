@@ -34,4 +34,4 @@ Bronnen die ik daarvoor gebruik heb zijn als volgt:
 
 ## Bereikt
 Deze week ben ik voor mijn gevoel heel veel verder gekomen. Waar ik vorige week alleen nog een werkende treemap had is nu mijn project visueel ook een stuk meer gegroeid. <br>
-...
+Daarnaast vind ik het ook echt leuk om met de styling bezig te zijn. 
