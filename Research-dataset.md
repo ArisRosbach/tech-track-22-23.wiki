@@ -28,7 +28,7 @@ Een tabel op de Disneyland Paris Wikipedia die alle attracties bevat van de 2 pa
 -	https://www.disney-magic.be/activiteiten/entertainment/attracties/ <br>
 Deze site bevat ook alle attracties van Disneyland Paris. Hier vind je ook wat meer metadata over elke attractie. Daarnaast is ook overzichtelijk gemaakt waar je alle attracties kunt vinden.
 
-## Advies
+## Advies dataset
 In de les ben ik gaan vragen aan de leraren wat nu precies de bedoeling is als het gaat om je data die je wilt gebruiken. <br>
 Het komt erop neer dat het het slimst is om een API te gebruiken aangezien we daar ook mee verder gaan in aankomende projecten. <br>
 Maar omdat ik zelf dus specifieke data zou willen gebruiken om een leuke visualisatie te kunnen maken is er ook een mogelijkheid om een eigen Excel te maken. Deze kan vervolgens worden omgezet naar een API. Op die manier leer ik omgaan met een API, maar bevat deze “leuke” data waar ik iets mee wil/kan doen.
