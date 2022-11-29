@@ -9,7 +9,10 @@ In het begin was ik echter nog een beetje zoekende. Mijn lijkt Disney een leuk o
 
 Na wat feedback van de leraren ben ik wel van plan een API te gebruiken, dit omdat we daar later ook mee zullen werken dus is het goed om daar nu al mee te expirimenteren. Maar omdat ik graag iets over Disneyland Paris zou willen doen ga ik mijn eigen data verzamelen in een excel en deze omzeten naar een API.
 
-Meer over mijn onderzoek vind je op de [Brainstorm & Research](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-&-Research) pagina. Hier heb ik mijn gehele proces in vast gelegd.
+Meer over mijn onderzoek vind je op de [Research dataset](https://github.com/ArisRosbach/tech-track-22-23/wiki/Research-dataset) pagina. Hier heb ik mijn gehele proces in vast gelegd.
+
+Daarnaast ben ik al een klein beetje gaan nadenken over de visualisatie die ik wil gaan maken. <br>
+Zo lijkt het me interessant om een treemap te maken met D3. Hier kan ik mijn zelfgemaakt API dan ook goed voor gebruiken. Meer hierover vind je op de [Brainstorm concept](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-concept) pagina
 
 ## College
 Deze week hadden we een gast college van Cas Obdamn, een samenvatting vind je op de [Data in Practice](https://github.com/ArisRosbach/tech-track-22-23/wiki/Data-in-Practice) pagina. Cas is een Data Engineer voor DEPT Agency. Hij kwam vertellen over hoe ze bij DEPT omgaan met data van een klant. 
