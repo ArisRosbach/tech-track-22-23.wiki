@@ -17,7 +17,7 @@
 * [Interactives](https://github.com/ArisRosbach/tech-track-22-23/wiki/Interactives)
 
 ## Research 💡 
-* [Brainstorm & Research](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-&-Research)
+* [Research dataset](https://github.com/ArisRosbach/tech-track-22-23/wiki/Research-dataset)
 * [Mijn API](https://github.com/ArisRosbach/tech-track-22-23/wiki/Mijn-API)
 * [D3.js](https://github.com/ArisRosbach/tech-track-22-23/wiki/D3.js)
 * [Scroll snap](https://github.com/ArisRosbach/tech-track-22-23/wiki/Scroll-snap)
