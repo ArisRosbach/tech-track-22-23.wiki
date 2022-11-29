@@ -1,6 +1,6 @@
 Welkom op de Wiki van mijn Repository voor de Tech Track binnen de Minor Information Design van CMD. 
 <p align="center">
-  <img width="70%" src="https://github.com/ArisRosbach/tech-track-22-23/blob/main/images/EindProduct-TechTrack.png" />
+  <img width="70%" src="https://github.com/ArisRosbach/tech-track-22-23/blob/main/images/EindProduct-TechTrack.JPG" />
 </p>
 
 ## Wat ga je hier vinden
