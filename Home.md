@@ -12,7 +12,7 @@ Je vind hier mijn weekproces, per week laat ik zien wat we hebben gedaan en wat 
 
 Kijk gerust rond op deze wiki om te zien wat ik heb geleerd en om te snappen waarom ik bepaalde keuzes heb gemaakt binnen dit project.
 
-### Concept
+## Concept
 De visualisatie gaat over Disneyland Paris. <br>
 De data die gebruikt wordt voor de visualisatie gaat over alle attracties die in de 2 Disney parken te vinden zijn.
 
