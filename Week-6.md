@@ -13,6 +13,7 @@ Een aantal bronnen die ik heb gebruikt zijn:
 * https://www.testim.io/blog/javascript-refactoring-5-plays-to-improve-code-quality/#:~:text=What%20Is%20Refactoring%20in%20JavaScript,changing%20the%20results%20it%20produces.
 * https://codepen.io/robertspier/pen/YzvjKJG
 * https://mappingwithd3.com/tutorials/basics/tooltip/
+* https://stackoverflow.com/questions/45065247/javascript-if-statement-using-includes
 
 ## College
 Van Vincent Vijn en Robbert Spier hebben we uitleg gekregen over het deployen van ons project. Dit kan zowel met Netlify, Vercel of Github Pages. Meer daarover op de [Deployment](https://github.com/ArisRosbach/tech-track-22-23/wiki/Deployment) pagina.
