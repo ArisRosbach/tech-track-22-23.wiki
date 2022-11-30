@@ -1,5 +1,6 @@
 # Inhoudsopgave 📖 
 * [Home](https://github.com/ArisRosbach/tech-track-22-23/wiki)
+* [Installatie](https://github.com/ArisRosbach/tech-track-22-23/Installatie)
 
 ## Weekproces ✏️ 
 * [Week 1](https://github.com/ArisRosbach/tech-track-22-23/wiki/Week-1)
