@@ -1,5 +1,6 @@
 Vanaf deze week hebben we alle stof gekregen die we nodig hebben voor het maken van een interactieve datavisualisatie.  <br>
-We gaan wat dieper in sommige onderwerpen in en verder is het vooral verder werken aan je project. Hierop zullen we ook feedback krijgen en zijn we dus bezig met het voorbereiden van de assesment.
+Wel hebben we nog uitleg gekregen over hoe we ons project kunnen deployen. <br>
+Verder is het vooral verder werken aan je project. We zijn dus bezig met het voorbereiden van de assessment.
 
 ## Aan de slag
 Deze week ben ik vooral bezig geweest met het uiterlijk en de gebruiksvriendelijkheid van mijn datavisualisatie. <br>
@@ -30,6 +31,12 @@ Bronnen die ik daarvoor gebruik heb zijn als volgt:
 * https://gramener.github.io/d3js-playbook/events.html
 * https://builtin.com/software-engineering-perspectives/innerhtml-vs-innertext
 
+### Deployment
+De laatste les ging deze week over deployment. Het is leuk dat we een project hebben staan in een repository maar dat zou betekenen dat iedereen die het wil zien je project eerst moet installeren. <br>
+Na uitleg en wat onderzoek heb ik het voor elkaar gekregen om mijn project te laten draaien op Vercel: <br>
+https://tech-track-22-23-orpin.vercel.app/
+
 ## Bereikt
 Deze week ben ik voor mijn gevoel heel veel verder gekomen. Waar ik vorige week alleen nog een werkende treemap had is nu mijn project visueel ook een stuk meer gegroeid. <br>
+Ook vind ik het erg leuk dat het me goed gelukt is om mijn project online te zetten met Vercel. Nu kan ik het aan mijn omgeving laten zien, wat altijd erg leuke reacties oplevert. <br>
 Daarnaast ben ik begonnen aan mijn ReadMe indelen zodat ik dat aan het eind helemaal kan aanvullen met de juiste informatie.
