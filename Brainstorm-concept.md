@@ -7,8 +7,16 @@ Ook heb ik te maken met de duur van een attractie, getallen waar eventueel mee t
 
 Inspiratie genoeg dus, dus dan kijken naar wat je allemaal met D3.js kunt maken. Als je kijkt bij de [D3 galerij](https://observablehq.com/@d3/gallery) op observablehq.com is er eigenlijk al snel de conclusie te trekken dat alles wat ik zou willen kan.
 
+## Voorbeelden
+Ook ben ik een beetje gaan rondkijken naar bestaande datavisualisaties. Ik heb er een aantal kunnen vinden die mij inspireren:
+* https://vasturiano.github.io/treemap-chart/example/flare/
+* https://www.dropbox.com/s/ipqlth27lbiykbd/companies-disney-owns.jpg?dl=0
+* https://podio.com/site/creative-routines
+* https://betfy.co.uk/internet-realtime/
+* https://touringplans.com/blog/wdw-attraction-wait-times-a-visual-representation/
+
 ## Voorkeur
-Toch gaat mijn voorkeur al snel naar een treemap. Een visualisatie die interactief kan zijn en goed valt vorm te geven, denk ik. <br>
+Mijn voorkeur gaat al snel uit naar een treemap. Een visualisatie die interactief kan zijn en goed valt vorm te geven, denk ik. <br>
 Als snel komt het idee tot stand om met de gebieden van de parken te werken. Alle attracties bevinden zich in een gebied dus is het leuk om te kijken hoeveel en welke je kunt vinden op welke plek in Disneyland Paris.
 
 Dus wat gaat het worden:
