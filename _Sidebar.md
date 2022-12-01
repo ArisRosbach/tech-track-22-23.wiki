@@ -17,6 +17,7 @@
 * [Nature Based Solutions](https://github.com/ArisRosbach/tech-track-22-23/wiki/Nature-Based-Solutions)
 * [Storytelling](https://github.com/ArisRosbach/tech-track-22-23/wiki/Storytelling)
 * [Interactives](https://github.com/ArisRosbach/tech-track-22-23/wiki/Interactives)
+* [Deployment](https://github.com/ArisRosbach/tech-track-22-23/wiki/Deployment)
 
 ## Research 💡 
 * [Research dataset](https://github.com/ArisRosbach/tech-track-22-23/wiki/Research-dataset)
@@ -24,4 +25,3 @@
 * [Brainstrom concept](https://github.com/ArisRosbach/tech-track-22-23/wiki/Brainstorm-concept)
 * [D3.js](https://github.com/ArisRosbach/tech-track-22-23/wiki/D3.js)
 * [Scroll snap](https://github.com/ArisRosbach/tech-track-22-23/wiki/Scroll-snap)
-* [Deployment](https://github.com/ArisRosbach/tech-track-22-23/wiki/Deployment)
